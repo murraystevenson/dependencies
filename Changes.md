@@ -2,6 +2,7 @@
 ------
 
 - OpenImageIO : Updated to version 3.2.3.0.
+- OpenShadingLanguage : Updated to version 1.15.9.0.
 
 12.0.0a4 (relative to 12.0.0a3)
 --------
