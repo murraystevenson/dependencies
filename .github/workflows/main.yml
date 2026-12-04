@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - '*_maintenance'
+      - 'cmakeBuild'
   pull_request:
     branches:
       - '*'
