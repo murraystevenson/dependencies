@@ -19,7 +19,7 @@ import stat
 import pathlib
 import time
 
-__version = "12.0.0a4"
+__version = "12.0.0a5"
 
 """
 Config file format

@@ -1,5 +1,10 @@
-12.x.x (relative to 12.0.0a4)
+12.x.x (relative to 12.0.0a5)
 ------
+
+
+
+12.0.0a5 (relative to 12.0.0a4)
+--------
 
 - Cortex : Updated to version 10.8.0.0a2.
 - OpenImageIO : Updated to version 3.2.3.0.
